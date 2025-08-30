@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayush Bhat's Blooming Elegance | Premium Flowers & Arrangements</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .playfair {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #f9f7f7 0%, #dbe2ef 50%, #c9d6df 100%);
+        }
+        
+        .flower-card {
+            transition: all 0.3s ease;
+        }
+        
+        .flower-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .cart-notification {
+            display: none;
+            animation: slideIn 0.3s ease;
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        .bloom-animation {
+            animation: bloom 2s ease-in-out infinite alternate;
+        }
+        
+        @keyframes bloom {
+            from { transform: scale(1); }
+            to { transform: scale(1.05); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/447de652-d6f2-4759-a411-010d8d588824.png" alt="Ayush Bhat's Blooms logo featuring elegant floral design with initials AB" class="h-10 w-10 rounded-full">
+                        <span class="ml-3 text-2xl font-bold playfair text-green-800">Ayush's Blooms</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium transition-colors">Home</a>
+                    <a href="#flowers" class="text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium transition-colors">Flowers</a>
+                    <a href="#about" class="text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium transition-colors">About</a>
+                    <a href="#services" class="text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium transition-colors">Services</a>
+                    <a href="#contact" class="text-gray-700 hover:text-green-600 px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                    <button id="cart-btn" class="relative bg-green-600 text-white px-4 py-2 rounded-full hover:bg-green-700 transition-colors">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span id="cart-count" class="absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">0</span>
+                    </button>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-700">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-gray-700 hover:text-green-600">Home</a>
+                <a href="#flowers" class="block px-3 py-2 text-gray-700 hover:text-green-600">Flowers</a>
+                <a href="#about" class="block px-3 py-2 text-gray-700 hover:text-green-600">About</a>
+                <a href="#services" class="block px-3 py-2 text-gray-700 hover:text-green-600">Services</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 hover:text-green-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient pt-32 pb-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-5xl md:text-7xl font-bold playfair text-green-800 mb-6 bloom-animation">
+                    Ayush's Blooming Elegance
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-600 mb-8 max-w-3xl mx-auto">
+                    Where every petal tells a story and every arrangement expresses emotion. Premium floral designs crafted with passion by Ayush Bhat.
+                </p>
+                <div class="space-y-4 sm:space-y-0 sm:space-x-4 sm:flex sm:justify-center">
+                    <a href="#flowers" class="inline-block bg-green-600 text-white px-8 py-4 rounded-full hover:bg-green-700 transition-colors font-semibold">
+                        Shop Now
+                    </a>
+                    <a href="#about" class="inline-block border-2 border-green-600 text-green-600 px-8 py-4 rounded-full hover:bg-green-600 hover:text-white transition-colors font-semibold">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Flowers -->
+    <section id="flowers" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold playfair text-green-800 mb-4">Featured Bouquets</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Handcrafted arrangements that speak the language of love, celebration, and beauty</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Flower 1 -->
+                <div class="flower-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b7d00f19-6ba4-4b25-82be-edfc8ceca502.png" alt="Luxury rose bouquet with mixed colors including deep red, soft pink and cream roses surrounded by eucalyptus leaves in elegant wrapping" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Royal Romance Bouquet</h3>
+                        <p class="text-gray-600 mb-4">Premium mixed roses with seasonal foliage</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-green-700">$89.99</span>
+                            <button class="add-to-cart bg-green-600 text-white px-4 py-2 rounded-full hover:bg-green-700 transition-colors" data-name="Royal Romance Bouquet" data-price="89.99">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flower 2 -->
+                <div class="flower-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0e01a030-4678-4543-9064-ee5def6c48b4.png" alt="Vibrant seasonal flower arrangement with sunflowers, daisies, and chrysanthemums in a rustic ceramic vase" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Sunshine Delight</h3>
+                        <p class="text-gray-600 mb-4">Bright seasonal flowers to light up any room</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-green-700">$65.99</span>
+                            <button class="add-to-cart bg-green-600 text-white px-4 py-2 rounded-full hover:bg-green-700 transition-colors" data-name="Sunshine Delight" data-price="65.99">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flower 3 -->
+                <div class="flower-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/89382e04-6804-4a11-bf0d-c478902b2a48.png" alt="Elegant orchid arrangement with white phalaenopsis orchids in a modern glass vase with decorative stones" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Orchid Elegance</h3>
+                        <p class="text-gray-600 mb-4">Sophisticated orchid display for modern spaces</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-green-700">$125.99</span>
+                            <button class="add-to-cart bg-green-600 text-white px-4 py-2 rounded-full hover:bg-green-700 transition-colors" data-name="Orchid Elegance" data-price="125.99">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flower 4 -->
+                <div class="flower-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/82787a7b-5c1d-41b0-b62a-7f6f75d0c536.png" alt="Lavender and white flower arrangement with hydrangeas, lilies, and baby's breath in a elegant crystal vase" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Lavender Dream</h3>
+                        <p class="text-gray-600 mb-4">Soft pastel arrangement perfect for weddings</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-green-700">$95.99</span>
+                            <button class="add-to-cart bg-green-600 text-white px-4 py-2 rounded-full hover:bg-green-700 transition-colors" data-name="Lavender Dream" data-price="95.99">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flower 5 -->
+                <div class="flower-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9b66897d-ecef-45c9-a2f5-870efb5b38cb.png" alt="Exotic tropical flower arrangement with birds of paradise, anthuriums, and tropical foliage in a contemporary planter" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Tropical Paradise</h3>
+                        <p class="text-gray-600 mb-4">Bold and exotic flowers for a statement piece</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-green-700">$110.99</span>
+                            <button class="add-to-cart bg-green-600 text-white px-4 py-2 rounded-full hover:bg-green-700 transition-colors" data-name="Tropical Paradise" data-price="110.99">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flower 6 -->
+                <div class="flower-card bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e191852c-835f-486a-9a93-72a7079fbac5.png" alt="Minimalist succulent arrangement with various desert plants in a modern concrete planter with decorative sand" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Desert Oasis</h3>
+                        <p class="text-gray-600 mb-4">Low-maintenance succulents for modern decor</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-2xl font-bold text-green-700">$75.99</span>
+                            <button class="add-to-cart bg-green-600 text-white px-4 py-2 rounded-full hover:bg-green-700 transition-colors" data-name="Desert Oasis" data-price="75.99">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-green-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold playfair text-green-800 mb-6">About Ayush Bhat</h2>
+                    <p class="text-gray-700 mb-4 text-lg">
+                        With over a decade of experience in floral design, Ayush Bhat has cultivated a unique approach to creating breathtaking floral arrangements that capture the essence of nature's beauty.
+                    </p>
+                    <p class="text-gray-700 mb-6 text-lg">
+                        What began as a passion for gardening evolved into a dedicated pursuit of floral artistry, combining traditional techniques with modern design sensibilities to create pieces that resonate with emotion and elegance.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-heart text-white"></i>
+                            </div>
+                            <span class="text-gray-700">Handcrafted with love and attention to detail</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-leaf text-white"></i>
+                            </div>
+                            <span class="text-gray-700">Sourced from sustainable local growers</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-truck text-white"></i>
+                            </div>
+                            <span class="text-gray-700">Same-day delivery available</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="rounded-2xl overflow-hidden shadow-2xl">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/cf066c6d-a2f4-421a-822f-13342e1922cd.png" alt="Portrait of Ayush Bhat working in a floral studio surrounded by beautiful flower arrangements and greenery" class="w-full h-auto">
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-lg">
+                        <h3 class="text-xl font-semibold text-green-800">Ayush Bhat</h3>
+                        <p class="text-gray-600">Founder & Master Florist</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold playfair text-green-800 mb-4">Our Services</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Comprehensive floral solutions for every occasion</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center p-8 bg-green-50 rounded-2xl hover:bg-green-100 transition-colors">
+                    <div class="w-20 h-20 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-gift text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Custom Arrangements</h3>
+                    <p class="text-gray-600">Personalized bouquets tailored to your specific preferences and occasion requirements.</p>
+                </div>
+                
+                <div class="text-center p-8 bg-green-50 rounded-2xl hover:bg-green-100 transition-colors">
+                    <div class="w-20 h-20 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-glass-cheers text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Event Decor</h3>
+                    <p class="text-gray-600">Complete floral decor solutions for weddings, corporate events, and special celebrations.</p>
+                </div>
+                
+                <div class="text-center p-8 bg-green-50 rounded-2xl hover:bg-green-100 transition-colors">
+                    <div class="w-20 h-20 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-home text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Subscription Service</h3>
+                    <p class="text-gray-600">Regular flower deliveries to keep your home or office fresh and beautiful every week.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-green-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold playfair mb-4">What Our Customers Say</h2>
+                <p class="text-green-200">Hear from our satisfied clients about their experience</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-green-700 p-8 rounded-2xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-600 rounded-full mr-4 overflow-hidden">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e0d0a646-d70e-4c02-b820-17ae462b0dcd.png" alt="Portrait of smiling female customer with dark hair and professional appearance" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Sarah Johnson</h4>
+                            <p class="text-green-200 text-sm">Wedding Client</p>
+                        </div>
+                    </div>
+                    <p class="text-green-100">"Ayush created the most breathtaking floral arrangements for our wedding. His attention to detail and creativity exceeded all expectations!"</p>
+                </div>
+                
+                <div class="bg-green-700 p-8 rounded-2xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-600 rounded-full mr-4 overflow-hidden">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3995b2a5-0d6f-4ddd-a4d4-52fb0f80821e.png" alt="Portrait of male corporate client in business attire with confident expression" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Michael Chen</h4>
+                            <p class="text-green-200 text-sm">Corporate Client</p>
+                        </div>
+                    </div>
+                    <p class="text-green-100">"We've been using Ayush's subscription service for our office for over a year. The flowers always arrive fresh and beautiful."</p>
+                </div>
+                
+                <div class="bg-green-700 p-8 rounded-2xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-600 rounded-full mr-4 overflow-hidden">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5b92fb19-d982-446b-a3b0-296e0356efe2.png" alt="Portrait of elderly woman with warm smile and gentle expression" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-semibold">Margaret Williams</h4>
+                            <p class="text-green-200 text-sm">Regular Customer</p>
+                        </div>
+                    </div>
+                    <p class="text-green-100">"I've never seen such beautiful arrangements! Ayush has a true gift for combining colors and textures in the most magical way."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-4xl font-bold playfair text-green-800 mb-6">Get In Touch</h2>
+                    <p class="text-gray-600 mb-8">
+                        Have a special request or need custom arrangements? Reach out to us and we'll create something beautiful together.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-map-marker-alt text-green-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Location</h4>
+                                <p class="text-gray-600">Jammu & Kashmir, India</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-phone text-green-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Phone</h4>
+                                <p class="text-gray-600">+91 9797372966</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope text-green-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Email</h4>
+                                <p class="text-gray-600">2022a1r030@mietjammu.in</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-clock text-green-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Hours</h4>
+                                <p class="text-gray-600">Mon-Sat: 9AM-6PM, Sun: 10AM-4PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-green-50 p-8 rounded-2xl">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">Send us a message</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <label class="block text-gray-700 mb-2">Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-600 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-600 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-600 focus:border-transparent"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-green-600 text-white py-3 rounded-lg hover:bg-green-700 transition-colors font-semibold">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-green-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold playfair mb-4">Ayush's Blooms</h3>
+                    <p class="text-green-200">Creating beautiful floral experiences since 2015</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-green-200 hover:text-white">Home</a></li>
+                        <li><a href="#flowers" class="text-green-200 hover:text-white">Shop</a></li>
+                        <li><a href="#about" class="text-green-200 hover:text-white">About</a></li>
+                        <li><a href="#contact" class="text-green-200 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-green-200 hover:text-white">Custom Arrangements</a></li>
+                        <li><a href="#" class="text-green-200 hover:text-white">Wedding Flowers</a></li>
+                        <li><a href="#" class="text-green-200 hover:text-white">Corporate Events</a></li>
+                        <li><a href="#" class="text-green-200 hover:text-white">Subscription</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-green-800 rounded-full flex items-center justify-center hover:bg-green-700">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-green-800 rounded-full flex items-center justify-center hover:bg-green-700">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-green-800 rounded-full flex items-center justify-center hover:bg-green-700">
+                            <i class="fab fa-pinterest"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-green-800 rounded-full flex items-center justify-center hover:bg-green-700">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-green-800 mt-8 pt-8 text-center">
+                <p class="text-green-200">© 2024 Ayush's Blooming Elegance. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Notification -->
+    <div id="cart-notification" class="cart-notification fixed top-20 right-4 bg-green-600 text-white px-6 py-4 rounded-lg shadow-lg z-50">
+        <div class="flex items-center">
+            <i class="fas fa-check-circle mr-3"></i>
+            <span>Item added to cart!</span>
+        </div>
+    </div>
+
+    <!-- Shopping Cart Modal -->
+    <div id="cart-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="absolute right-0 top-0 h-full w-full max-w-md bg-white shadow-xl">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-2xl font-bold text-gray-800">Your Cart</h3>
+                    <button id="close-cart" class="text-gray-400 hover:text-gray-600">
+                        <i class="fas fa-times text-2xl"></i>
+                    </button>
+                </div>
+                
+                <div id="cart-items" class="space-y-4 mb-6">
+                    <!-- Cart items will be dynamically added here -->
+                    <p class="text-gray-500 text-center py-8" id="empty-cart-message">Your cart is empty</p>
+                </div>
+                
+                <div class="border-t pt-4 mb-6">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gray-600">Subtotal</span>
+                        <span id="cart-subtotal" class="font-semibold">$0.00</span>
+                    </div>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-gray-600">Delivery</span>
+                        <span class="font-semibold">$15.00</span>
+                    </div>
+                    <div class="flex justify-between items-center text-lg font-bold">
+                        <span>Total</span>
+                        <span id="cart-total">$15.00</span>
+                    </div>
+                </div>
+                
+                <button class="w-full bg-green-600 text-white py-3 rounded-lg hover:bg-green-700 transition-colors font-semibold">
+                    Proceed to Checkout
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile menu toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileMenuBtn.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+            
+            // Cart functionality
+            const cartBtn = document.getElementById('cart-btn');
+            const cartModal = document.getElementById('cart-modal');
+            const closeCart = document.getElementById('close-cart');
+            const cartCount = document.getElementById('cart-count');
+            const cartNotification = document.getElementById('cart-notification');
+            const cartItems = document.getElementById('cart-items');
+            const emptyCartMessage = document.getElementById('empty-cart-message');
+            const cartSubtotal = document.getElementById('cart-subtotal');
+            const cartTotal = document.getElementById('cart-total');
+            
+            let cart = [];
+            
+            // Add to cart functionality
+            document.querySelectorAll('.add-to-cart').forEach(button => {
+                button.addEventListener('click', function() {
+                    const name = this.dataset.name;
+                    const price = parseFloat(this.dataset.price);
+                    
+                    // Add item to cart
+                    const existingItem = cart.find(item => item.name === name);
+                    if (existingItem) {
+                        existingItem.quantity += 1;
+                    } else {
+                        cart.push({
+                            name: name,
+                            price: price,
+                            quantity: 1
+                        });
+                    }
+                    
+                    // Update cart count
+                    updateCartCount();
+                    
+                    // Show notification
+                    cartNotification.style.display = 'block';
+                    setTimeout(() => {
+                        cartNotification.style.display = 'none';
+                    }, 3000);
+                });
+            });
+            
+            // Cart modal
+            cartBtn.addEventListener('click', function() {
+                updateCartDisplay();
+                cartModal.classList.remove('hidden');
+            });
+            
+            closeCart.addEventListener('click', function() {
+                cartModal.classList.add('hidden');
+            });
+            
+            function updateCartCount() {
+                const totalItems = cart.reduce((total, item) => total + item.quantity, 0);
+                cartCount.textContent = totalItems;
+            }
+            
+            function updateCartDisplay() {
+                if (cart.length === 0) {
+                    emptyCartMessage.style.display = 'block';
+                    cartItems.innerHTML = '';
+                } else {
+                    emptyCartMessage.style.display = 'none';
+                    cartItems.innerHTML = '';
+                    
+                    let subtotal = 0;
+                    
+                    cart.forEach(item => {
+                        const itemTotal = item.price * item.quantity;
+                        subtotal += itemTotal;
+                        
+                        const cartItem = document.createElement('div');
+                        cartItem.className = 'flex justify-between items-center p-4 bg-gray-50 rounded-lg';
+                        cartItem.innerHTML = `
+                            <div>
+                                <h4 class="font-semibold">${item.name}</h4>
+                                <p class="text-gray-600">$${item.price.toFixed(2)} × ${item.quantity}</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="font-semibold">$${itemTotal.toFixed(2)}</p>
+                               
